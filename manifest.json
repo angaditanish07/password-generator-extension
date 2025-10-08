@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "version": "1.0",
+  "name": "Personal Passwords",
+  "description": "A simple password generator and manager extension.",
+  "action": {
+    "default_popup": "passwords.html",
+    "default_icon": "icon.png"
+  },
+  "permissions": ["storage", "clipboardWrite","tabs"]
+}
